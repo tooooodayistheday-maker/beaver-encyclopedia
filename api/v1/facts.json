@@ -1,6 +1,22 @@
 {
   "data": [
     {
+      "id": "threads-18075367871769387",
+      "title": "歐亞河狸冬季領地縮小至單次水下巡邏範圍",
+      "fact": "在水面結冰的冬季，歐亞河狸的領地範圍會縮減至每天僅需單次水下潛遊就能巡邏完畢的區域。",
+      "story": "在水面結冰的冬季，歐亞河狸的領地範圍會縮減至每天僅需單次水下潛遊就能巡邏完畢的區域。\n\n在溫暖的月份中，歐亞河狸的領地沿著岸線可延伸一至五公里。然而到了冬季，因為有冰層覆蓋，牠們的領地大小便會降至每天單次水下潛遊即可巡邏完畢的範圍。",
+      "category": "Threads 河狸短篇",
+      "source_name": "密西根大學動物多樣性資料庫・歐亞河狸",
+      "source_url": "https://animaldiversity.org/accounts/Castor_fiber/",
+      "threads_url": "https://www.threads.com/@tooooodayistheday/post/DgUXBhjoxFI",
+      "url": "https://tooooodayistheday-maker.github.io/beaver-encyclopedia/#fact=threads-18075367871769387",
+      "published_date": "2026-11-29",
+      "primary_source_url": "https://animaldiversity.org/accounts/Castor_fiber/",
+      "source_count": 1,
+      "is_test": false,
+      "updated_at": "2026-11-29T16:05:40+08:00"
+    },
+    {
       "id": "threads-18036685847850391",
       "title": "北美河狸後腿比前腿長的行走特徵",
       "fact": "北美河狸在陸地上行走時，身體後端會高於前端。",
@@ -1058,5 +1074,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 66
+  "total": 67
 }

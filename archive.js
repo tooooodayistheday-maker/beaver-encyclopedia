@@ -152,6 +152,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "密西根大學動物多樣性資料庫・北美河狸",
     "url": "https://animaldiversity.org/accounts/Castor_canadensis/"
   },
+  "threads-18075367871769387-source-1": {
+    "name": "密西根大學動物多樣性資料庫・歐亞河狸",
+    "url": "https://animaldiversity.org/accounts/Castor_fiber/"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -210,6 +214,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18075367871769387",
+    "category": "Threads 河狸短篇",
+    "title": "歐亞河狸冬季領地縮小至單次水下巡邏範圍",
+    "summary": "在水面結冰的冬季，歐亞河狸的領地範圍會縮減至每天僅需單次水下潛遊就能巡邏完畢的區域。",
+    "body": "在水面結冰的冬季，歐亞河狸的領地範圍會縮減至每天僅需單次水下潛遊就能巡邏完畢的區域。\n\n在溫暖的月份中，歐亞河狸的領地沿著岸線可延伸一至五公里。然而到了冬季，因為有冰層覆蓋，牠們的領地大小便會降至每天單次水下潛遊即可巡邏完畢的範圍。",
+    "paragraphs": [
+      "在水面結冰的冬季，歐亞河狸的領地範圍會縮減至每天僅需單次水下潛遊就能巡邏完畢的區域。",
+      "在溫暖的月份中，歐亞河狸的領地沿著岸線可延伸一至五公里。然而到了冬季，因為有冰層覆蓋，牠們的領地大小便會降至每天單次水下潛遊即可巡邏完畢的範圍。"
+    ],
+    "species": "歐亞河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18075367871769387-source-1",
+    "sourceIds": [
+      "threads-18075367871769387-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-11-29",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DgUXBhjoxFI",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "在水面結冰的冬季，歐亞河狸的領地範圍會縮減至什麼程度？",
+      "options": [
+        "沿著岸線延伸一至五公里",
+        "每天僅需單次水下潛遊就能巡邏完畢的區域",
+        "由家族成員分工巡邏十公里",
+        "完全放棄巡邏且終日不離巢穴"
+      ],
+      "answer": 1,
+      "explanation": "在水面結冰的冬季，歐亞河狸的領地範圍會縮減至每天僅需單次水下潛遊就能巡邏完畢的區域。"
+    }
+  },
   {
     "id": "threads-18036685847850391",
     "category": "Threads 河狸短篇",
