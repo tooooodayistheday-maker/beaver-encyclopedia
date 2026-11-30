@@ -156,6 +156,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "密西根大學動物多樣性資料庫・歐亞河狸",
     "url": "https://animaldiversity.org/accounts/Castor_fiber/"
   },
+  "threads-17958154305039003-source-1": {
+    "name": "史密森尼國家動物園",
+    "url": "https://nationalzoo.si.edu/animals/beaver"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -214,6 +218,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-17958154305039003",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸臉部觸鬚的探測功能",
+    "summary": "北美河狸的臉部與頭部周圍長有觸鬚。這些觸鬚能夠協助北美河狸探測周遭的物體。",
+    "body": "北美河狸的臉部與頭部周圍長有觸鬚。這些觸鬚能夠協助北美河狸探測周遭的物體。\n\n這項構造在特定環境中特別有幫助。當北美河狸身處狹窄的通道，或是在黑暗的水中活動時，觸鬚能有效協助牠們探測周遭的物體。",
+    "paragraphs": [
+      "北美河狸的臉部與頭部周圍長有觸鬚。這些觸鬚能夠協助北美河狸探測周遭的物體。",
+      "這項構造在特定環境中特別有幫助。當北美河狸身處狹窄的通道，或是在黑暗的水中活動時，觸鬚能有效協助牠們探測周遭的物體。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-17958154305039003-source-1",
+    "sourceIds": [
+      "threads-17958154305039003-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-11-30",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DgW72SdIPyq",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "根據本則內容，北美河狸臉部與頭部周圍的觸鬚具有什麼作用？",
+      "options": [
+        "調節水下的游泳速度",
+        "協助北美河狸探測周遭的物體",
+        "維持體溫避免熱量散失",
+        "在陸地上支撐身體平衡"
+      ],
+      "answer": 1,
+      "explanation": "這些觸鬚能夠協助北美河狸探測周遭的物體。"
+    }
+  },
   {
     "id": "threads-18075367871769387",
     "category": "Threads 河狸短篇",
