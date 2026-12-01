@@ -160,6 +160,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "史密森尼國家動物園",
     "url": "https://nationalzoo.si.edu/animals/beaver"
   },
+  "threads-18126024842515565-source-1": {
+    "name": "美國國家公園管理局・阿卡迪亞",
+    "url": "https://www.nps.gov/articles/north-american-beaver-acadia.htm"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -218,6 +222,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18126024842515565",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸共享氣味標記辨識家族成員",
+    "summary": "北美河狸具有高度發達的嗅覺，除了用於挑選食物，也能用來辨識群體內的家族成員。",
+    "body": "北美河狸具有高度發達的嗅覺，除了用於挑選食物，也能用來辨識群體內的家族成員。\n\n在北美河狸的群體中，家族成員之間共享某些相同的氣味標記，這項特徵正是北美河狸能夠辨識自家人與陌生個體的原因。",
+    "paragraphs": [
+      "北美河狸具有高度發達的嗅覺，除了用於挑選食物，也能用來辨識群體內的家族成員。",
+      "在北美河狸的群體中，家族成員之間共享某些相同的氣味標記，這項特徵正是北美河狸能夠辨識自家人與陌生個體的原因。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18126024842515565-source-1",
+    "sourceIds": [
+      "threads-18126024842515565-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-01",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DgZgcl2FPH1",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "北美河狸能夠辨識自家人與陌生個體的關鍵原因是什麼？",
+      "options": [
+        "依靠水流震動進行感知",
+        "共享某些相同的氣味標記",
+        "具備敏銳的水下視力",
+        "辨聽彼此發出的叫聲"
+      ],
+      "answer": 1,
+      "explanation": "在北美河狸的群體中，家族成員之間共享某些相同的氣味標記，這項特徵正是北美河狸能夠辨識自家人與陌生個體的原因。"
+    }
+  },
   {
     "id": "threads-17958154305039003",
     "category": "Threads 河狸短篇",
