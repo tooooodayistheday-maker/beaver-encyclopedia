@@ -1,6 +1,22 @@
 {
   "data": [
     {
+      "id": "threads-18450935704183458",
+      "title": "北美河狸底層絨毛困住空氣保暖",
+      "fact": "北美河狸的身體構造非常適應在冰冷的水中游泳。",
+      "story": "北美河狸的身體構造非常適應在冰冷的水中游泳。\n\n北美河狸毛皮的頂層具有防水功能。北美河狸的底層絨毛則能夠困住空氣，藉此讓皮膚保持溫暖。",
+      "category": "Threads 河狸短篇",
+      "source_name": "俄勒岡動物園",
+      "source_url": "https://www.oregonzoo.org/animals/american-beaver",
+      "threads_url": "https://www.threads.com/@tooooodayistheday/post/DgcFLFGlJCs",
+      "url": "https://tooooodayistheday-maker.github.io/beaver-encyclopedia/#fact=threads-18450935704183458",
+      "published_date": "2026-12-02",
+      "primary_source_url": "https://www.oregonzoo.org/animals/american-beaver",
+      "source_count": 1,
+      "is_test": false,
+      "updated_at": "2026-12-02T16:03:36+08:00"
+    },
+    {
       "id": "threads-18126024842515565",
       "title": "北美河狸共享氣味標記辨識家族成員",
       "fact": "北美河狸具有高度發達的嗅覺，除了用於挑選食物，也能用來辨識群體內的家族成員。",
@@ -1106,5 +1122,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 69
+  "total": 70
 }

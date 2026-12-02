@@ -164,6 +164,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "美國國家公園管理局・阿卡迪亞",
     "url": "https://www.nps.gov/articles/north-american-beaver-acadia.htm"
   },
+  "threads-18450935704183458-source-1": {
+    "name": "俄勒岡動物園",
+    "url": "https://www.oregonzoo.org/animals/american-beaver"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -222,6 +226,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18450935704183458",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸底層絨毛困住空氣保暖",
+    "summary": "北美河狸的身體構造非常適應在冰冷的水中游泳。",
+    "body": "北美河狸的身體構造非常適應在冰冷的水中游泳。\n\n北美河狸毛皮的頂層具有防水功能。北美河狸的底層絨毛則能夠困住空氣，藉此讓皮膚保持溫暖。",
+    "paragraphs": [
+      "北美河狸的身體構造非常適應在冰冷的水中游泳。",
+      "北美河狸毛皮的頂層具有防水功能。北美河狸的底層絨毛則能夠困住空氣，藉此讓皮膚保持溫暖。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18450935704183458-source-1",
+    "sourceIds": [
+      "threads-18450935704183458-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-02",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DgcFLFGlJCs",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "北美河狸的底層絨毛有什麼作用？",
+      "options": [
+        "困住空氣",
+        "吸收水分",
+        "排出鹽分",
+        "摩擦生熱"
+      ],
+      "answer": 0,
+      "explanation": "北美河狸的底層絨毛則能夠困住空氣，藉此讓皮膚保持溫暖。"
+    }
+  },
   {
     "id": "threads-18126024842515565",
     "category": "Threads 河狸短篇",
