@@ -168,6 +168,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "俄勒岡動物園",
     "url": "https://www.oregonzoo.org/animals/american-beaver"
   },
+  "threads-18129954121893937-source-1": {
+    "name": "美國國家公園管理局・冰河國家公園",
+    "url": "https://www.nps.gov/glac/learn/education/beaver-natural-history-narrative.htm"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -226,6 +230,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18129954121893937",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸在水中儲存樹枝過冬",
+    "summary": "為了準備過冬，北美河狸會將樹枝儲存在水中。",
+    "body": "為了準備過冬，北美河狸會將樹枝儲存在水中。\n\n北美河狸會食用落葉樹樹枝的內皮或形成層。當冬天的池塘結冰時，預先儲存在水中的樹枝，能讓北美河狸輕易取得食物。",
+    "paragraphs": [
+      "為了準備過冬，北美河狸會將樹枝儲存在水中。",
+      "北美河狸會食用落葉樹樹枝的內皮或形成層。當冬天的池塘結冰時，預先儲存在水中的樹枝，能讓北美河狸輕易取得食物。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18129954121893937-source-1",
+    "sourceIds": [
+      "threads-18129954121893937-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-03",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/Dgep-dlGWyI",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "北美河狸在準備過冬時會採取什麼行動？",
+      "options": [
+        "將樹枝儲存在水中",
+        "遷徙至溫暖水域",
+        "在乾草堆中冬眠",
+        "停止一切進食活動"
+      ],
+      "answer": 0,
+      "explanation": "為了準備過冬，北美河狸會將樹枝儲存在水中。"
+    }
+  },
   {
     "id": "threads-18450935704183458",
     "category": "Threads 河狸短篇",
