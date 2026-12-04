@@ -172,6 +172,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "美國國家公園管理局・冰河國家公園",
     "url": "https://www.nps.gov/glac/learn/education/beaver-natural-history-narrative.htm"
   },
+  "threads-18151846258603118-source-1": {
+    "name": "阿拉斯加魚類與野生動物部門",
+    "url": "https://www.adfg.alaska.gov/index.cfm?adfg=beaver.main"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -230,6 +234,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18151846258603118",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸以尾巴作為第五隻腿維持平衡",
+    "summary": "北美河狸在砍倒樹木時會以後腿站立。這時北美河狸的尾巴就像第五隻腿一樣，被用來維持身體的平衡。",
+    "body": "北美河狸在砍倒樹木時會以後腿站立。這時北美河狸的尾巴就像第五隻腿一樣，被用來維持身體的平衡。\n\n北美河狸長有一條寬闊的黑色尾巴。當北美河狸以後腿站立時，這條尾巴就像第五隻腿，負責在砍樹時用來維持平衡。",
+    "paragraphs": [
+      "北美河狸在砍倒樹木時會以後腿站立。這時北美河狸的尾巴就像第五隻腿一樣，被用來維持身體的平衡。",
+      "北美河狸長有一條寬闊的黑色尾巴。當北美河狸以後腿站立時，這條尾巴就像第五隻腿，負責在砍樹時用來維持平衡。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18151846258603118-source-1",
+    "sourceIds": [
+      "threads-18151846258603118-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-04",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DghOr2_D32N",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "北美河狸在砍倒樹木時以後腿站立，尾巴有什麼作用？",
+      "options": [
+        "用來儲存越冬脂肪",
+        "被用來維持身體的平衡",
+        "作為浮動運送的工具",
+        "用來拍打泥土築水壩"
+      ],
+      "answer": 1,
+      "explanation": "這時北美河狸的尾巴就像第五隻腿一樣，被用來維持身體的平衡。"
+    }
+  },
   {
     "id": "threads-18129954121893937",
     "category": "Threads 河狸短篇",
