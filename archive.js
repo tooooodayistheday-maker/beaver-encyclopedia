@@ -176,6 +176,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "阿拉斯加魚類與野生動物部門",
     "url": "https://www.adfg.alaska.gov/index.cfm?adfg=beaver.main"
   },
+  "threads-18098198141177964-source-1": {
+    "name": "美國國家公園管理局・白令陸橋",
+    "url": "https://www.nps.gov/bela/learn/nature/beaver.htm"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -234,6 +238,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18098198141177964",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸幼崽兩歲才離家築巢",
+    "summary": "北美河狸的幼崽在四月至六月之間出生，每胎會有兩至四隻。",
+    "body": "北美河狸的幼崽在四月至六月之間出生，每胎會有兩至四隻。\n\n這些北美河狸幼崽會一直與父母同住。直到牠們長到兩歲時，才會離開父母，外出建造屬於自己的家園。",
+    "paragraphs": [
+      "北美河狸的幼崽在四月至六月之間出生，每胎會有兩至四隻。",
+      "這些北美河狸幼崽會一直與父母同住。直到牠們長到兩歲時，才會離開父母，外出建造屬於自己的家園。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18098198141177964-source-1",
+    "sourceIds": [
+      "threads-18098198141177964-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-05",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DgjzVFzoEGW",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "北美河狸的幼崽通常在長到幾歲時，才會外出建造屬於自己的家園？",
+      "options": [
+        "一歲",
+        "兩歲",
+        "三歲",
+        "四歲"
+      ],
+      "answer": 1,
+      "explanation": "直到牠們長到兩歲時，才會離開父母，外出建造屬於自己的家園。"
+    }
+  },
   {
     "id": "threads-18151846258603118",
     "category": "Threads 河狸短篇",
