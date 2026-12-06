@@ -180,6 +180,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "美國國家公園管理局・白令陸橋",
     "url": "https://www.nps.gov/bela/learn/nature/beaver.htm"
   },
+  "threads-17915580147576997-source-1": {
+    "name": "美國國家公園管理局・落磯山",
+    "url": "https://www.nps.gov/romo/learn/nature/beavers.htm"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -238,6 +242,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-17915580147576997",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸水壩的高度與長度規模",
+    "summary": "北美河狸建造的水壩規模相當驚人，高度可達七英尺，長度更可延伸至一千碼。",
+    "body": "北美河狸建造的水壩規模相當驚人，高度可達七英尺，長度更可延伸至一千碼。\n\n為了築起水壩，北美河狸會以灌木與樹木作為建材，其中特別偏好柳樹與白楊樹。牠們利用前方的長門牙啃斷樹幹與樹枝來收集材料，而水壩形成的水池也能保護群體免於掠食者的威脅。",
+    "paragraphs": [
+      "北美河狸建造的水壩規模相當驚人，高度可達七英尺，長度更可延伸至一千碼。",
+      "為了築起水壩，北美河狸會以灌木與樹木作為建材，其中特別偏好柳樹與白楊樹。牠們利用前方的長門牙啃斷樹幹與樹枝來收集材料，而水壩形成的水池也能保護群體免於掠食者的威脅。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-17915580147576997-source-1",
+    "sourceIds": [
+      "threads-17915580147576997-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-06",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DgmYISYFGa_",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "根據本文，北美河狸建造的水壩長度可延伸至多少？",
+      "options": [
+        "一百碼",
+        "五百碼",
+        "一千碼",
+        "兩千碼"
+      ],
+      "answer": 2,
+      "explanation": "北美河狸建造的水壩規模相當驚人，高度可達七英尺，長度更可延伸至一千碼。"
+    }
+  },
   {
     "id": "threads-18098198141177964",
     "category": "Threads 河狸短篇",
