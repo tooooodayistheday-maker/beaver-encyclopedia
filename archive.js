@@ -184,6 +184,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "美國國家公園管理局・落磯山",
     "url": "https://www.nps.gov/romo/learn/nature/beavers.htm"
   },
+  "threads-18105580391393429-source-1": {
+    "name": "密西根大學動物多樣性資料庫・歐亞河狸",
+    "url": "https://animaldiversity.org/accounts/Castor_fiber/"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -242,6 +246,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18105580391393429",
+    "category": "Threads 河狸短篇",
+    "title": "歐亞河狸多以岸邊洞穴為巢",
+    "summary": "歐亞河狸並不總是住在水上的樹枝巢屋裡。牠們的巢穴通常是挖掘在河流或池塘岸邊的洞穴。",
+    "body": "歐亞河狸並不總是住在水上的樹枝巢屋裡。牠們的巢穴通常是挖掘在河流或池塘岸邊的洞穴。\n\n只有在岸邊環境不適合挖掘的地點，歐亞河狸才會改用樹枝與泥土，在遠離岸邊的位置建造巢屋。相較於北美河狸，歐亞河狸的行為也較為保守，通常只會建造規模小得多的水壩與巢屋。",
+    "paragraphs": [
+      "歐亞河狸並不總是住在水上的樹枝巢屋裡。牠們的巢穴通常是挖掘在河流或池塘岸邊的洞穴。",
+      "只有在岸邊環境不適合挖掘的地點，歐亞河狸才會改用樹枝與泥土，在遠離岸邊的位置建造巢屋。相較於北美河狸，歐亞河狸的行為也較為保守，通常只會建造規模小得多的水壩與巢屋。"
+    ],
+    "species": "歐亞河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18105580391393429-source-1",
+    "sourceIds": [
+      "threads-18105580391393429-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-07",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/Dgo866IFNZG",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "根據本文，歐亞河狸的巢穴通常位於何處？",
+      "options": [
+        "漂浮在深水區中央的木筏",
+        "挖掘在河流或池塘岸邊的洞穴",
+        "高大樹冠層上的樹枝平臺",
+        "遠離水域的乾燥草原地底"
+      ],
+      "answer": 1,
+      "explanation": "牠們的巢穴通常是挖掘在河流或池塘岸邊的洞穴。"
+    }
+  },
   {
     "id": "threads-17915580147576997",
     "category": "Threads 河狸短篇",
