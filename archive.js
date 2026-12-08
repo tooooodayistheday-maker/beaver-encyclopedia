@@ -188,6 +188,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "密西根大學動物多樣性資料庫・歐亞河狸",
     "url": "https://animaldiversity.org/accounts/Castor_fiber/"
   },
+  "threads-18401698741229005-source-1": {
+    "name": "史密森尼國家動物園",
+    "url": "https://nationalzoo.si.edu/animals/beaver"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -246,6 +250,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18401698741229005",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸用前腳掌捧食的進食方式",
+    "summary": "北美河狸的前腳掌小巧且靈活，長有五根腳趾與發達的挖掘爪，適合在陸地上活動並抓握樹枝。",
+    "body": "北美河狸的前腳掌小巧且靈活，長有五根腳趾與發達的挖掘爪，適合在陸地上活動並抓握樹枝。\n\n在進食的時候，北美河狸會用前腳掌捧住食物，並以類似啃食玉米棒的方式進食。",
+    "paragraphs": [
+      "北美河狸的前腳掌小巧且靈活，長有五根腳趾與發達的挖掘爪，適合在陸地上活動並抓握樹枝。",
+      "在進食的時候，北美河狸會用前腳掌捧住食物，並以類似啃食玉米棒的方式進食。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18401698741229005-source-1",
+    "sourceIds": [
+      "threads-18401698741229005-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-08",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DgrhuDrGU2p",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "根據本文，北美河狸在進食時會如何處理與食用食物？",
+      "options": [
+        "只用後腳掌壓住食物，再直接低頭啃咬",
+        "用前腳掌捧住食物，並以類似啃食玉米棒的方式進食",
+        "將食物含在嘴裡帶回水中，不需使用前腳掌",
+        "用寬扁的尾巴捲住食物，並直接整塊吞下"
+      ],
+      "answer": 1,
+      "explanation": "在進食的時候，北美河狸會用前腳掌捧住食物，並以類似啃食玉米棒的方式進食。"
+    }
+  },
   {
     "id": "threads-18105580391393429",
     "category": "Threads 河狸短篇",
