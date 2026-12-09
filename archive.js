@@ -192,6 +192,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "史密森尼國家動物園",
     "url": "https://nationalzoo.si.edu/animals/beaver"
   },
+  "threads-18137418829690797-source-1": {
+    "name": "美國國家公園管理局・阿卡迪亞",
+    "url": "https://www.nps.gov/articles/north-american-beaver-acadia.htm"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -250,6 +254,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18137418829690797",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸的二十顆牙齒與臼齒分工",
+    "summary": "北美河狸共有二十顆牙齒，其中十六顆是位於口中的臼齒，另外四顆則是位於前方的門牙。",
+    "body": "北美河狸共有二十顆牙齒，其中十六顆是位於口中的臼齒，另外四顆則是位於前方的門牙。\n\n這十六顆臼齒專門用來磨碎食物；而前方四顆大型的橘色門牙富含鐵質，負責啃咬並砍倒樹木與灌木。",
+    "paragraphs": [
+      "北美河狸共有二十顆牙齒，其中十六顆是位於口中的臼齒，另外四顆則是位於前方的門牙。",
+      "這十六顆臼齒專門用來磨碎食物；而前方四顆大型的橘色門牙富含鐵質，負責啃咬並砍倒樹木與灌木。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18137418829690797-source-1",
+    "sourceIds": [
+      "threads-18137418829690797-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-09",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DguGgrGHyEB",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "北美河狸共有幾顆負責磨碎食物的臼齒？",
+      "options": [
+        "四顆",
+        "十六顆",
+        "二十顆",
+        "十二顆"
+      ],
+      "answer": 1,
+      "explanation": "這十六顆臼齒專門用來磨碎食物；而前方四顆大型的橘色門牙富含鐵質，負責啃咬並砍倒樹木與灌木。"
+    }
+  },
   {
     "id": "threads-18401698741229005",
     "category": "Threads 河狸短篇",
