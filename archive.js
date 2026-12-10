@@ -196,6 +196,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "美國國家公園管理局・阿卡迪亞",
     "url": "https://www.nps.gov/articles/north-american-beaver-acadia.htm"
   },
+  "threads-18003225387012944-source-1": {
+    "name": "俄勒岡動物園",
+    "url": "https://www.oregonzoo.org/animals/american-beaver"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -254,6 +258,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18003225387012944",
+    "category": "Threads 河狸短篇",
+    "title": "山河狸並非真正的河狸",
+    "summary": "山河狸（Aplodontia rufa）其實並不是真正的河狸。不過牠們確實會像河狸一樣，啃咬樹皮並咬斷樹枝，而且有時會讓…",
+    "body": "山河狸（Aplodontia rufa）其實並不是真正的河狸。不過牠們確實會像河狸一樣，啃咬樹皮並咬斷樹枝，而且有時會讓人將牠們與河狸混淆。\n\n山河狸原產於太平洋西北地區與喀斯喀特山脈，棲息在潮濕的森林裡，而不是生活在水裡。與北美河狸相比，山河狸的體型更小，而且沒有尾巴。",
+    "paragraphs": [
+      "山河狸（Aplodontia rufa）其實並不是真正的河狸。不過牠們確實會像河狸一樣，啃咬樹皮並咬斷樹枝，而且有時會讓人將牠們與河狸混淆。",
+      "山河狸原產於太平洋西北地區與喀斯喀特山脈，棲息在潮濕的森林裡，而不是生活在水裡。與北美河狸相比，山河狸的體型更小，而且沒有尾巴。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18003225387012944-source-1",
+    "sourceIds": [
+      "threads-18003225387012944-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-10",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DgwrW9DiSRS",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "與北美河狸相比，山河狸具有下列哪一項特徵？",
+      "options": [
+        "主要生活在水裡並建造大型水壩",
+        "體型更小，而且沒有尾巴",
+        "體型更大，且長有寬闊扁平的尾巴",
+        "完全不會啃咬樹皮或咬斷樹枝"
+      ],
+      "answer": 1,
+      "explanation": "與北美河狸相比，山河狸的體型更小，而且沒有尾巴。"
+    }
+  },
   {
     "id": "threads-18137418829690797",
     "category": "Threads 河狸短篇",
