@@ -1,6 +1,22 @@
 {
   "data": [
     {
+      "id": "threads-17965177386279145",
+      "title": "北美河狸是北美洲體型最大的齧齒類動物",
+      "fact": "北美河狸主要是水棲動物，同時也是北美洲體型最大的齧齒類動物。",
+      "story": "北美河狸主要是水棲動物，同時也是北美洲體型最大的齧齒類動物。\n\n北美河狸的體重範圍為十三至三十二公斤，體長則介於九百至一千一百七十毫米之間。這樣碩大的體型，也讓成年北美河狸得以嚇阻大多數的掠食者。",
+      "category": "Threads 河狸短篇",
+      "source_name": "密西根大學動物多樣性資料庫・北美河狸",
+      "source_url": "https://animaldiversity.org/accounts/Castor_canadensis/",
+      "threads_url": "https://www.threads.com/@tooooodayistheday/post/DgzQHunCcYZ",
+      "url": "https://tooooodayistheday-maker.github.io/beaver-encyclopedia/#fact=threads-17965177386279145",
+      "published_date": "2026-12-11",
+      "primary_source_url": "https://animaldiversity.org/accounts/Castor_canadensis/",
+      "source_count": 1,
+      "is_test": false,
+      "updated_at": "2026-12-11T16:01:47+08:00"
+    },
+    {
       "id": "threads-18003225387012944",
       "title": "山河狸並非真正的河狸",
       "fact": "山河狸（Aplodontia rufa）其實並不是真正的河狸。不過牠們確實會像河狸一樣，啃咬樹皮並咬斷樹枝，而且有時會讓…",
@@ -1250,5 +1266,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 78
+  "total": 79
 }

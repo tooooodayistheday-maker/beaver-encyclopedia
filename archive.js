@@ -200,6 +200,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "俄勒岡動物園",
     "url": "https://www.oregonzoo.org/animals/american-beaver"
   },
+  "threads-17965177386279145-source-1": {
+    "name": "密西根大學動物多樣性資料庫・北美河狸",
+    "url": "https://animaldiversity.org/accounts/Castor_canadensis/"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -258,6 +262,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-17965177386279145",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸是北美洲體型最大的齧齒類動物",
+    "summary": "北美河狸主要是水棲動物，同時也是北美洲體型最大的齧齒類動物。",
+    "body": "北美河狸主要是水棲動物，同時也是北美洲體型最大的齧齒類動物。\n\n北美河狸的體重範圍為十三至三十二公斤，體長則介於九百至一千一百七十毫米之間。這樣碩大的體型，也讓成年北美河狸得以嚇阻大多數的掠食者。",
+    "paragraphs": [
+      "北美河狸主要是水棲動物，同時也是北美洲體型最大的齧齒類動物。",
+      "北美河狸的體重範圍為十三至三十二公斤，體長則介於九百至一千一百七十毫米之間。這樣碩大的體型，也讓成年北美河狸得以嚇阻大多數的掠食者。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-17965177386279145-source-1",
+    "sourceIds": [
+      "threads-17965177386279145-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-11",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DgzQHunCcYZ",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "北美河狸在北美洲的齧齒類動物中屬於哪一種體型？",
+      "options": [
+        "北美洲體型最大的齧齒類動物",
+        "北美洲體型最小的齧齒類動物",
+        "北美洲體型居中的齧齒類動物",
+        "北美洲體型最輕的齧齒類動物"
+      ],
+      "answer": 0,
+      "explanation": "北美河狸主要是水棲動物，同時也是北美洲體型最大的齧齒類動物。"
+    }
+  },
   {
     "id": "threads-18003225387012944",
     "category": "Threads 河狸短篇",
