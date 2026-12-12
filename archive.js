@@ -204,6 +204,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "密西根大學動物多樣性資料庫・北美河狸",
     "url": "https://animaldiversity.org/accounts/Castor_canadensis/"
   },
+  "threads-18132777269479047-source-1": {
+    "name": "阿拉斯加魚類與野生動物部門",
+    "url": "https://www.adfg.alaska.gov/index.cfm?adfg=beaver.main"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -262,6 +266,40 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18132777269479047",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸在樹幹斷裂時會跑開且不搬運巨樹",
+    "summary": "北美河狸在砍樹時，當樹幹斷裂的瞬間就會立刻跑開。",
+    "body": "北美河狸在砍樹時，當樹幹斷裂的瞬間就會立刻跑開。\n\n一般用於築壩的樹木，樹樁直徑平均約十至三十公分，但曾有紀錄顯示北美河狸使用高達四十五公尺的大樹。\n\n面對體積過於龐大的樹木，牠們不會將整棵樹搬走，而是直接剝下樹皮食用；只有較小的樹木會被切成方便移動的小段，拖入水中用於修補水壩與巢穴。",
+    "paragraphs": [
+      "北美河狸在砍樹時，當樹幹斷裂的瞬間就會立刻跑開。",
+      "一般用於築壩的樹木，樹樁直徑平均約十至三十公分，但曾有紀錄顯示北美河狸使用高達四十五公尺的大樹。",
+      "面對體積過於龐大的樹木，牠們不會將整棵樹搬走，而是直接剝下樹皮食用；只有較小的樹木會被切成方便移動的小段，拖入水中用於修補水壩與巢穴。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18132777269479047-source-1",
+    "sourceIds": [
+      "threads-18132777269479047-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-12",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/Dg106K_H_iY",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "根據文章，北美河狸面對體積過於龐大的樹木時會怎麼處理？",
+      "options": [
+        "直接剝下樹皮食用",
+        "切成方便移動的小段",
+        "將整棵樹拖入水中",
+        "用來修補水壩與巢穴"
+      ],
+      "answer": 0,
+      "explanation": "面對體積過於龐大的樹木，牠們不會將整棵樹搬走，而是直接剝下樹皮食用"
+    }
+  },
   {
     "id": "threads-17965177386279145",
     "category": "Threads 河狸短篇",

@@ -1,6 +1,22 @@
 {
   "data": [
     {
+      "id": "threads-18132777269479047",
+      "title": "北美河狸在樹幹斷裂時會跑開且不搬運巨樹",
+      "fact": "北美河狸在砍樹時，當樹幹斷裂的瞬間就會立刻跑開。",
+      "story": "北美河狸在砍樹時，當樹幹斷裂的瞬間就會立刻跑開。\n\n一般用於築壩的樹木，樹樁直徑平均約十至三十公分，但曾有紀錄顯示北美河狸使用高達四十五公尺的大樹。\n\n面對體積過於龐大的樹木，牠們不會將整棵樹搬走，而是直接剝下樹皮食用；只有較小的樹木會被切成方便移動的小段，拖入水中用於修補水壩與巢穴。",
+      "category": "Threads 河狸短篇",
+      "source_name": "阿拉斯加魚類與野生動物部門",
+      "source_url": "https://www.adfg.alaska.gov/index.cfm?adfg=beaver.main",
+      "threads_url": "https://www.threads.com/@tooooodayistheday/post/Dg106K_H_iY",
+      "url": "https://tooooodayistheday-maker.github.io/beaver-encyclopedia/#fact=threads-18132777269479047",
+      "published_date": "2026-12-12",
+      "primary_source_url": "https://www.adfg.alaska.gov/index.cfm?adfg=beaver.main",
+      "source_count": 1,
+      "is_test": false,
+      "updated_at": "2026-12-12T16:01:49+08:00"
+    },
+    {
       "id": "threads-17965177386279145",
       "title": "北美河狸是北美洲體型最大的齧齒類動物",
       "fact": "北美河狸主要是水棲動物，同時也是北美洲體型最大的齧齒類動物。",
@@ -1266,5 +1282,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 79
+  "total": 80
 }
