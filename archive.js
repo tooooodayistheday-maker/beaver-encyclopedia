@@ -208,6 +208,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "阿拉斯加魚類與野生動物部門",
     "url": "https://www.adfg.alaska.gov/index.cfm?adfg=beaver.main"
   },
+  "threads-18157298089506601-source-1": {
+    "name": "美國國家公園管理局・白令陸橋",
+    "url": "https://www.nps.gov/bela/learn/nature/beaver.htm"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -266,6 +270,40 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18157298089506601",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸進駐阿拉斯加蛇紋石溫泉",
+    "summary": "北美河狸在歷史上並未棲息於阿拉斯加極區，直到一九八零年代初期才首度在白令陸橋國家保護區被觀察到。",
+    "body": "北美河狸在歷史上並未棲息於阿拉斯加極區，直到一九八零年代初期才首度在白令陸橋國家保護區被觀察到。\n\n在該保護區的蛇紋石溫泉，溫泉水使當地即使在寒冷的冬季也不會結冰，科學家推測這為北美河狸提供了理想的環境。\n\n原本較溫暖的氣溫讓溫泉區得以長出較大的棉白楊樹，但在北美河狸遷入後，當地的棉白楊樹便迅速且徹底地消失，取而代之的是河狸的水壩與巢屋。",
+    "paragraphs": [
+      "北美河狸在歷史上並未棲息於阿拉斯加極區，直到一九八零年代初期才首度在白令陸橋國家保護區被觀察到。",
+      "在該保護區的蛇紋石溫泉，溫泉水使當地即使在寒冷的冬季也不會結冰，科學家推測這為北美河狸提供了理想的環境。",
+      "原本較溫暖的氣溫讓溫泉區得以長出較大的棉白楊樹，但在北美河狸遷入後，當地的棉白楊樹便迅速且徹底地消失，取而代之的是河狸的水壩與巢屋。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18157298089506601-source-1",
+    "sourceIds": [
+      "threads-18157298089506601-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-13",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/Dg4ZufeHzad",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "根據文章，北美河狸遷入蛇紋石溫泉後，當地原本生長的棉白楊樹發生了什麼變化？",
+      "options": [
+        "迅速且徹底地消失",
+        "只在冬季停止生長",
+        "數量大幅增加並擴散",
+        "全數被改造成冬季糧倉"
+      ],
+      "answer": 0,
+      "explanation": "原本較溫暖的氣溫讓溫泉區得以長出較大的棉白楊樹，但在北美河狸遷入後，當地的棉白楊樹便迅速且徹底地消失，取而代之的是河狸的水壩與巢屋。"
+    }
+  },
   {
     "id": "threads-18132777269479047",
     "category": "Threads 河狸短篇",
