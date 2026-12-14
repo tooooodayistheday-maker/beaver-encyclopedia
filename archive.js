@@ -212,6 +212,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "美國國家公園管理局・白令陸橋",
     "url": "https://www.nps.gov/bela/learn/nature/beaver.htm"
   },
+  "threads-18162116776520051-source-1": {
+    "name": "美國國家公園管理局・冰河國家公園",
+    "url": "https://www.nps.gov/glac/learn/education/beaver-natural-history-narrative.htm"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -270,6 +274,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18162116776520051",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸以蹼狀後腳如船槳般划水游泳",
+    "summary": "北美河狸在陸地上移動緩慢，會成為郊狼與美洲獅的獵物；但在水中時，身為優秀游泳者的牠們能安全避開掠食者。",
+    "body": "北美河狸在陸地上移動緩慢，會成為郊狼與美洲獅的獵物；但在水中時，身為優秀游泳者的牠們能安全避開掠食者。\n\n北美河狸的後腳長有蹼，游泳時會像船槳一樣划水，這讓牠們在水中成為出色的游泳好手。",
+    "paragraphs": [
+      "北美河狸在陸地上移動緩慢，會成為郊狼與美洲獅的獵物；但在水中時，身為優秀游泳者的牠們能安全避開掠食者。",
+      "北美河狸的後腳長有蹼，游泳時會像船槳一樣划水，這讓牠們在水中成為出色的游泳好手。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18162116776520051-source-1",
+    "sourceIds": [
+      "threads-18162116776520051-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-14",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/Dg6-grgE9bY",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "北美河狸在游泳時，會用哪個部位像船槳一樣划水？",
+      "options": [
+        "前腳",
+        "後腳",
+        "門牙",
+        "耳朵"
+      ],
+      "answer": 1,
+      "explanation": "北美河狸的後腳長有蹼，游泳時會像船槳一樣划水，這讓牠們在水中成為出色的游泳好手。"
+    }
+  },
   {
     "id": "threads-18157298089506601",
     "category": "Threads 河狸短篇",

@@ -1,6 +1,22 @@
 {
   "data": [
     {
+      "id": "threads-18162116776520051",
+      "title": "北美河狸以蹼狀後腳如船槳般划水游泳",
+      "fact": "北美河狸在陸地上移動緩慢，會成為郊狼與美洲獅的獵物；但在水中時，身為優秀游泳者的牠們能安全避開掠食者。",
+      "story": "北美河狸在陸地上移動緩慢，會成為郊狼與美洲獅的獵物；但在水中時，身為優秀游泳者的牠們能安全避開掠食者。\n\n北美河狸的後腳長有蹼，游泳時會像船槳一樣划水，這讓牠們在水中成為出色的游泳好手。",
+      "category": "Threads 河狸短篇",
+      "source_name": "美國國家公園管理局・冰河國家公園",
+      "source_url": "https://www.nps.gov/glac/learn/education/beaver-natural-history-narrative.htm",
+      "threads_url": "https://www.threads.com/@tooooodayistheday/post/Dg6-grgE9bY",
+      "url": "https://tooooodayistheday-maker.github.io/beaver-encyclopedia/#fact=threads-18162116776520051",
+      "published_date": "2026-12-14",
+      "primary_source_url": "https://www.nps.gov/glac/learn/education/beaver-natural-history-narrative.htm",
+      "source_count": 1,
+      "is_test": false,
+      "updated_at": "2026-12-14T16:01:56+08:00"
+    },
+    {
       "id": "threads-18157298089506601",
       "title": "北美河狸進駐阿拉斯加蛇紋石溫泉",
       "fact": "北美河狸在歷史上並未棲息於阿拉斯加極區，直到一九八零年代初期才首度在白令陸橋國家保護區被觀察到。",
@@ -1298,5 +1314,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 81
+  "total": 82
 }
