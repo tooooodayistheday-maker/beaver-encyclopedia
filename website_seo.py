@@ -121,7 +121,12 @@ def build(root):
  for path in sorted(root.rglob('*.html')):
   rel=path.relative_to(root).as_posix()
   if rel.startswith(excluded) or rel in ('api-test.html','api-docs.html','integration-guide.html'):continue
-  s=path.read_text('utf-8');soup=BeautifulSoup(s,'html.parser')
+  s=path.read_text('utf-8')
+  if key=='beaver':
+   # All entry pages need the self-contained tracker, including direct article visits.
+   s=re.sub(r'<script\b[^>]*\bsrc=["\'][^"\']*analytics\.js(?:\?[^"\']*)?["\'][^>]*>\s*</script>','',s,flags=re.I)
+   s=s.replace('</head>',f'<script defer src="{base}analytics.js?v=20261215-default"></script></head>')
+  soup=BeautifulSoup(s,'html.parser')
   s=re.sub(r'<!-- SEO-META-START -->.*?<!-- SEO-META-END -->','',s,flags=re.S)
   if not soup.head or not soup.body:continue
   title=text(soup.title) or site

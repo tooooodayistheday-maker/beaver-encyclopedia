@@ -85,12 +85,12 @@
   $('#again').onclick=()=>{quizzes=quizRound();track('quiz_restart',{mode:'flip'});renderQuiz()};
  }
 
- $('#privacy').onclick=()=>{$('#analyticsStatus').textContent=window.BEAVER_CONFIG?.gaId?`目前設定：${window.beaverAnalytics.allowed()?'已允許分析':'尚未允許分析'}。`:'網站分析尚未啟用，等待管理者設定 GA4。';$('#privacyDialog').showModal();};
+ $('#privacy').onclick=()=>{$('#analyticsStatus').textContent=window.BEAVER_CONFIG?.gaId?`目前設定：${window.beaverAnalytics.allowed()?'分析已啟用':'分析已停用'}。`:'網站分析尚未啟用，等待管理者設定 GA4。';$('#privacyDialog').showModal();};
  const analyticsNotice=$('#analyticsNotice');
  const chooseAnalytics=allow=>{window.beaverAnalytics.consent(allow);analyticsNotice.hidden=true;if($('#privacyDialog').open)$('#privacyDialog').close();toast(allow?'已允許網站分析':'已停用網站分析');};
  $('#allow').onclick=()=>chooseAnalytics(true);$('#deny').onclick=()=>chooseAnalytics(false);
  $('#noticeAllow').onclick=()=>chooseAnalytics(true);$('#noticeDeny').onclick=()=>chooseAnalytics(false);
- try{analyticsNotice.hidden=localStorage.getItem('beaver-analytics')!==null;}catch{analyticsNotice.hidden=false;}
+ analyticsNotice.hidden=true;
  document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const href=a.getAttribute('href')||'';if(href.startsWith('#'))track('section_navigate',{section:href.slice(1)});if(a.classList.contains('source-link')||a.classList.contains('species-source'))track('reference_click',{link_url:a.href});});
  if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting&&window.beaverAnalytics?.allowed()){track('species_view',{species:entry.target.classList.contains('eurasian')?'Castor fiber':'Castor canadensis'});observer.unobserve(entry.target);}},{threshold:.5});document.querySelectorAll('.species-card').forEach(el=>observer.observe(el));}
  
