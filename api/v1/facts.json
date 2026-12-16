@@ -1,6 +1,22 @@
 {
   "data": [
     {
+      "id": "threads-18026615120728346",
+      "title": "歐亞河狸避開帶有掠食者氣味的食物",
+      "fact": "歐亞河狸會避開帶有掠食者氣味的食物。",
+      "story": "歐亞河狸會避開帶有掠食者氣味的食物。\n\n歐亞河狸是草食性動物，主要以植物為食。在自然環境中，狼、棕熊與赤狐都是歐亞河狸的天敵，而歐亞河狸在面對帶有這些掠食者氣味的食物時，會選擇避開不吃。",
+      "category": "Threads 河狸短篇",
+      "source_name": "密西根大學動物多樣性資料庫・歐亞河狸",
+      "source_url": "https://animaldiversity.org/accounts/Castor_fiber/",
+      "threads_url": "https://www.threads.com/@tooooodayistheday/post/DhAIGGQE5dO",
+      "url": "https://tooooodayistheday-maker.github.io/beaver-encyclopedia/#fact=threads-18026615120728346",
+      "published_date": "2026-12-16",
+      "primary_source_url": "https://animaldiversity.org/accounts/Castor_fiber/",
+      "source_count": 1,
+      "is_test": false,
+      "updated_at": "2026-12-16T16:01:47+08:00"
+    },
+    {
       "id": "threads-18162116776520051",
       "title": "北美河狸以蹼狀後腳如船槳般划水游泳",
       "fact": "北美河狸在陸地上移動緩慢，會成為郊狼與美洲獅的獵物；但在水中時，身為優秀游泳者的牠們能安全避開掠食者。",
@@ -1314,5 +1330,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 82
+  "total": 83
 }

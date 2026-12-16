@@ -216,6 +216,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "美國國家公園管理局・冰河國家公園",
     "url": "https://www.nps.gov/glac/learn/education/beaver-natural-history-narrative.htm"
   },
+  "threads-18026615120728346-source-1": {
+    "name": "密西根大學動物多樣性資料庫・歐亞河狸",
+    "url": "https://animaldiversity.org/accounts/Castor_fiber/"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -274,6 +278,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18026615120728346",
+    "category": "Threads 河狸短篇",
+    "title": "歐亞河狸避開帶有掠食者氣味的食物",
+    "summary": "歐亞河狸會避開帶有掠食者氣味的食物。",
+    "body": "歐亞河狸會避開帶有掠食者氣味的食物。\n\n歐亞河狸是草食性動物，主要以植物為食。在自然環境中，狼、棕熊與赤狐都是歐亞河狸的天敵，而歐亞河狸在面對帶有這些掠食者氣味的食物時，會選擇避開不吃。",
+    "paragraphs": [
+      "歐亞河狸會避開帶有掠食者氣味的食物。",
+      "歐亞河狸是草食性動物，主要以植物為食。在自然環境中，狼、棕熊與赤狐都是歐亞河狸的天敵，而歐亞河狸在面對帶有這些掠食者氣味的食物時，會選擇避開不吃。"
+    ],
+    "species": "歐亞河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18026615120728346-source-1",
+    "sourceIds": [
+      "threads-18026615120728346-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-16",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhAIGGQE5dO",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "歐亞河狸在進食時會避開哪一種食物？",
+      "options": [
+        "帶有掠食者氣味的食物",
+        "富含水分的水生植物",
+        "長在岸邊的嫩樹枝",
+        "浸泡在水中的樹皮"
+      ],
+      "answer": 0,
+      "explanation": "歐亞河狸會避開帶有掠食者氣味的食物。"
+    }
+  },
   {
     "id": "threads-18162116776520051",
     "category": "Threads 河狸短篇",
