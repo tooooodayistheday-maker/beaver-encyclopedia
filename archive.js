@@ -220,6 +220,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "密西根大學動物多樣性資料庫・歐亞河狸",
     "url": "https://animaldiversity.org/accounts/Castor_fiber/"
   },
+  "threads-18084984557741979-source-1": {
+    "name": "史密森尼國家動物園",
+    "url": "https://nationalzoo.si.edu/animals/beaver"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -278,6 +282,40 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18084984557741979",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸巢屋的通風煙囪與木屑地板",
+    "summary": "北美河狸會建造圓頂狀的巢屋，居住空間位於水面之上，寬約一點二公尺、高約零點六公尺，並由厚達三分之一公尺的牆壁提供隔熱保暖…",
+    "body": "北美河狸會建造圓頂狀的巢屋，居住空間位於水面之上，寬約一點二公尺、高約零點六公尺，並由厚達三分之一公尺的牆壁提供隔熱保暖。\n\n為了維持室內通風，這座巢屋的屋頂留有一個稱為「煙囪」的小型通氣孔。\n\n此外，巢室地板通常會鋪上木屑，用來吸收多餘的水氣並作為墊料。",
+    "paragraphs": [
+      "北美河狸會建造圓頂狀的巢屋，居住空間位於水面之上，寬約一點二公尺、高約零點六公尺，並由厚達三分之一公尺的牆壁提供隔熱保暖。",
+      "為了維持室內通風，這座巢屋的屋頂留有一個稱為「煙囪」的小型通氣孔。",
+      "此外，巢室地板通常會鋪上木屑，用來吸收多餘的水氣並作為墊料。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18084984557741979-source-1",
+    "sourceIds": [
+      "threads-18084984557741979-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-17",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhCs-Xlk9Rf",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "北美河狸在巢屋地板鋪上木屑的主要用途為何？",
+      "options": [
+        "用來吸收多餘的水氣並作為墊料",
+        "用來阻擋掠食者從水下進入",
+        "用來當作冬季儲存的食物",
+        "用來修補屋頂的通氣孔"
+      ],
+      "answer": 0,
+      "explanation": "此外，巢室地板通常會鋪上木屑，用來吸收多餘的水氣並作為墊料。"
+    }
+  },
   {
     "id": "threads-18026615120728346",
     "category": "Threads 河狸短篇",

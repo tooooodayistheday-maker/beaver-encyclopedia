@@ -1,6 +1,22 @@
 {
   "data": [
     {
+      "id": "threads-18084984557741979",
+      "title": "北美河狸巢屋的通風煙囪與木屑地板",
+      "fact": "北美河狸會建造圓頂狀的巢屋，居住空間位於水面之上，寬約一點二公尺、高約零點六公尺，並由厚達三分之一公尺的牆壁提供隔熱保暖…",
+      "story": "北美河狸會建造圓頂狀的巢屋，居住空間位於水面之上，寬約一點二公尺、高約零點六公尺，並由厚達三分之一公尺的牆壁提供隔熱保暖。\n\n為了維持室內通風，這座巢屋的屋頂留有一個稱為「煙囪」的小型通氣孔。\n\n此外，巢室地板通常會鋪上木屑，用來吸收多餘的水氣並作為墊料。",
+      "category": "Threads 河狸短篇",
+      "source_name": "史密森尼國家動物園",
+      "source_url": "https://nationalzoo.si.edu/animals/beaver",
+      "threads_url": "https://www.threads.com/@tooooodayistheday/post/DhCs-Xlk9Rf",
+      "url": "https://tooooodayistheday-maker.github.io/beaver-encyclopedia/#fact=threads-18084984557741979",
+      "published_date": "2026-12-17",
+      "primary_source_url": "https://nationalzoo.si.edu/animals/beaver",
+      "source_count": 1,
+      "is_test": false,
+      "updated_at": "2026-12-17T16:02:38+08:00"
+    },
+    {
       "id": "threads-18026615120728346",
       "title": "歐亞河狸避開帶有掠食者氣味的食物",
       "fact": "歐亞河狸會避開帶有掠食者氣味的食物。",
@@ -1330,5 +1346,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 83
+  "total": 84
 }
