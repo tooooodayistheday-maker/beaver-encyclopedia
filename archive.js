@@ -224,6 +224,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "史密森尼國家動物園",
     "url": "https://nationalzoo.si.edu/animals/beaver"
   },
+  "threads-18071864390803529-source-1": {
+    "name": "美國國家公園管理局・阿卡迪亞",
+    "url": "https://www.nps.gov/articles/north-american-beaver-acadia.htm"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -282,6 +286,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18071864390803529",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸護毛的冬季換毛機制",
+    "summary": "北美河狸的毛皮分為兩層，內層是細密柔軟的灰色絨毛，外層則是護毛。",
+    "body": "北美河狸的毛皮分為兩層，內層是細密柔軟的灰色絨毛，外層則是護毛。\n\n當冬季來臨時，北美河狸的護毛會脫落並長出新的一層，在冬天提供優異的隔熱與保暖效果。",
+    "paragraphs": [
+      "北美河狸的毛皮分為兩層，內層是細密柔軟的灰色絨毛，外層則是護毛。",
+      "當冬季來臨時，北美河狸的護毛會脫落並長出新的一層，在冬天提供優異的隔熱與保暖效果。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18071864390803529-source-1",
+    "sourceIds": [
+      "threads-18071864390803529-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-18",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhFRs8ho0WW",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "根據這則冷知識，北美河狸在冬季來臨時，護毛會發生什麼變化？",
+      "options": [
+        "會全部變成灰色絨毛",
+        "會脫落並長出新的一層",
+        "會完全停止生長一年",
+        "會褪去所有毛皮過冬"
+      ],
+      "answer": 1,
+      "explanation": "當冬季來臨時，北美河狸的護毛會脫落並長出新的一層，在冬天提供優異的隔熱與保暖效果。"
+    }
+  },
   {
     "id": "threads-18084984557741979",
     "category": "Threads 河狸短篇",
