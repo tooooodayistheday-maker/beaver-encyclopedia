@@ -228,6 +228,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "美國國家公園管理局・阿卡迪亞",
     "url": "https://www.nps.gov/articles/north-american-beaver-acadia.htm"
   },
+  "threads-18121490033113465-source-1": {
+    "name": "俄勒岡動物園",
+    "url": "https://www.oregonzoo.org/animals/american-beaver"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -286,6 +290,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18121490033113465",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸幼崽出生時即長滿毛髮並睜開雙眼",
+    "summary": "北美河狸的幼崽在剛出生時，體重介於半磅到一磅半之間，但身體已經長滿毛髮，而且雙眼是睜開的。",
+    "body": "北美河狸的幼崽在剛出生時，體重介於半磅到一磅半之間，但身體已經長滿毛髮，而且雙眼是睜開的。\n\n雌性北美河狸約在三歲時產下第一胎，每胎有二到四隻幼崽。出生幾天後，這些幼崽就能跟著父母潛出巢屋，一起探索周遭的環境。",
+    "paragraphs": [
+      "北美河狸的幼崽在剛出生時，體重介於半磅到一磅半之間，但身體已經長滿毛髮，而且雙眼是睜開的。",
+      "雌性北美河狸約在三歲時產下第一胎，每胎有二到四隻幼崽。出生幾天後，這些幼崽就能跟著父母潛出巢屋，一起探索周遭的環境。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18121490033113465-source-1",
+    "sourceIds": [
+      "threads-18121490033113465-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-19",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhH2eAvI0Rs",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "北美河狸的幼崽剛出生時具有下列哪項特徵？",
+      "options": [
+        "全身沒有毛髮，且雙眼完全緊閉",
+        "身體已經長滿毛髮，而且雙眼是睜開的",
+        "體重可達十磅以上，且沒有尾巴",
+        "必須等到三歲後才會張開雙眼"
+      ],
+      "answer": 1,
+      "explanation": "北美河狸的幼崽在剛出生時，體重介於半磅到一磅半之間，但身體已經長滿毛髮，而且雙眼是睜開的。"
+    }
+  },
   {
     "id": "threads-18071864390803529",
     "category": "Threads 河狸短篇",

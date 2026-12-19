@@ -1,6 +1,22 @@
 {
   "data": [
     {
+      "id": "threads-18121490033113465",
+      "title": "北美河狸幼崽出生時即長滿毛髮並睜開雙眼",
+      "fact": "北美河狸的幼崽在剛出生時，體重介於半磅到一磅半之間，但身體已經長滿毛髮，而且雙眼是睜開的。",
+      "story": "北美河狸的幼崽在剛出生時，體重介於半磅到一磅半之間，但身體已經長滿毛髮，而且雙眼是睜開的。\n\n雌性北美河狸約在三歲時產下第一胎，每胎有二到四隻幼崽。出生幾天後，這些幼崽就能跟著父母潛出巢屋，一起探索周遭的環境。",
+      "category": "Threads 河狸短篇",
+      "source_name": "俄勒岡動物園",
+      "source_url": "https://www.oregonzoo.org/animals/american-beaver",
+      "threads_url": "https://www.threads.com/@tooooodayistheday/post/DhH2eAvI0Rs",
+      "url": "https://tooooodayistheday-maker.github.io/beaver-encyclopedia/#fact=threads-18121490033113465",
+      "published_date": "2026-12-19",
+      "primary_source_url": "https://www.oregonzoo.org/animals/american-beaver",
+      "source_count": 1,
+      "is_test": false,
+      "updated_at": "2026-12-19T16:01:46+08:00"
+    },
+    {
       "id": "threads-18071864390803529",
       "title": "北美河狸護毛的冬季換毛機制",
       "fact": "北美河狸的毛皮分為兩層，內層是細密柔軟的灰色絨毛，外層則是護毛。",
@@ -1362,5 +1378,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 85
+  "total": 86
 }
