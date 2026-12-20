@@ -232,6 +232,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "俄勒岡動物園",
     "url": "https://www.oregonzoo.org/animals/american-beaver"
   },
+  "threads-17924543061494332-source-1": {
+    "name": "密西根大學動物多樣性資料庫・北美河狸",
+    "url": "https://animaldiversity.org/accounts/Castor_canadensis/"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -290,6 +294,40 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-17924543061494332",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸水壩對環境的破壞與木材損失",
+    "summary": "北美河狸常被認為對環境有益，但牠們建造的水壩有時也會對環境造成破壞。",
+    "body": "北美河狸常被認為對環境有益，但牠們建造的水壩有時也會對環境造成破壞。\n\n在湍急的溪流中，北美河狸的水壩會減緩水流速度，改變當地的動植物組成，有時還會造成泥沙淤積。\n\n此外，這些水壩可能會淹沒低窪地區，有時甚至會造成大量的木材損失。",
+    "paragraphs": [
+      "北美河狸常被認為對環境有益，但牠們建造的水壩有時也會對環境造成破壞。",
+      "在湍急的溪流中，北美河狸的水壩會減緩水流速度，改變當地的動植物組成，有時還會造成泥沙淤積。",
+      "此外，這些水壩可能會淹沒低窪地區，有時甚至會造成大量的木材損失。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-17924543061494332-source-1",
+    "sourceIds": [
+      "threads-17924543061494332-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-20",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhKbR4Fo5Q9",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "根據本文，北美河狸建造的水壩可能會帶來下列哪一種負面影響？",
+      "options": [
+        "使溪流流速大幅加快並減少泥沙沉積",
+        "淹沒低窪地區，有時甚至會造成大量的木材損失",
+        "讓高海拔山區的林木生長速度變慢",
+        "導致當地所有水生植物在冬季全部枯萎"
+      ],
+      "answer": 1,
+      "explanation": "此外，這些水壩可能會淹沒低窪地區，有時甚至會造成大量的木材損失。"
+    }
+  },
   {
     "id": "threads-18121490033113465",
     "category": "Threads 河狸短篇",
