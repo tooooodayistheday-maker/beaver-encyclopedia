@@ -236,6 +236,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "密西根大學動物多樣性資料庫・北美河狸",
     "url": "https://animaldiversity.org/accounts/Castor_canadensis/"
   },
+  "threads-18166988656505192-source-1": {
+    "name": "阿拉斯加魚類與野生動物部門",
+    "url": "https://www.adfg.alaska.gov/index.cfm?adfg=beaver.main"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -294,6 +298,40 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18166988656505192",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸尾巴根部腺體與香水基底",
+    "summary": "北美河狸的學名「Castor canadensis」，其實源自於牠們尾巴根部附近的腺體（castor glands）。",
+    "body": "北美河狸的學名「Castor canadensis」，其實源自於牠們尾巴根部附近的腺體（castor glands）。\n\n這些腺體會分泌一種氣味濃烈的油狀物質，北美河狸平時會利用這種分泌物進行氣味標記來彼此溝通。\n\n由於這種物質對許多動物都具有吸引力，它也曾被用作誘捕餌料以及香水的基底。",
+    "paragraphs": [
+      "北美河狸的學名「Castor canadensis」，其實源自於牠們尾巴根部附近的腺體（castor glands）。",
+      "這些腺體會分泌一種氣味濃烈的油狀物質，北美河狸平時會利用這種分泌物進行氣味標記來彼此溝通。",
+      "由於這種物質對許多動物都具有吸引力，它也曾被用作誘捕餌料以及香水的基底。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18166988656505192-source-1",
+    "sourceIds": [
+      "threads-18166988656505192-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-21",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhNAFBrAbFT",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "北美河狸尾巴根部附近的腺體所分泌的油狀物質，曾被用作下列哪一種用途？",
+      "options": [
+        "建築水壩的防水黏著劑",
+        "誘捕餌料以及香水的基底",
+        "巢屋地板的防潮木屑",
+        "冬季毛皮的隔熱塗層"
+      ],
+      "answer": 1,
+      "explanation": "由於這種物質對許多動物都具有吸引力，它也曾被用作誘捕餌料以及香水的基底。"
+    }
+  },
   {
     "id": "threads-17924543061494332",
     "category": "Threads 河狸短篇",
