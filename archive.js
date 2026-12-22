@@ -240,6 +240,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "阿拉斯加魚類與野生動物部門",
     "url": "https://www.adfg.alaska.gov/index.cfm?adfg=beaver.main"
   },
+  "threads-17887425369535284-source-1": {
+    "name": "美國國家公園管理局・白令陸橋",
+    "url": "https://www.nps.gov/bela/learn/nature/beaver.htm"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -298,6 +302,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-17887425369535284",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸冬季不會冬眠",
+    "summary": "北美河狸是半水棲的哺乳動物，即使到了冬天也並不會冬眠。",
+    "body": "北美河狸是半水棲的哺乳動物，即使到了冬天也並不會冬眠。\n\n雖然不會進入冬眠狀態，但北美河狸在冬季的活動量會大幅減少，並且將大部分的冬天時間都待在舒適的巢屋裡。",
+    "paragraphs": [
+      "北美河狸是半水棲的哺乳動物，即使到了冬天也並不會冬眠。",
+      "雖然不會進入冬眠狀態，但北美河狸在冬季的活動量會大幅減少，並且將大部分的冬天時間都待在舒適的巢屋裡。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-17887425369535284-source-1",
+    "sourceIds": [
+      "threads-17887425369535284-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-22",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhPk38Vj1pa",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "北美河狸在冬天會如何度過冬季？",
+      "options": [
+        "進入冬眠狀態，並將大部分時間待在水中",
+        "將大部分的冬天時間都待在舒適的巢屋裡",
+        "增加冬季的活動量，並完全離開巢屋生活",
+        "遷徙到溫暖的南方，直到春天再返回巢屋"
+      ],
+      "answer": 1,
+      "explanation": "雖然不會進入冬眠狀態，但北美河狸在冬季的活動量會大幅減少，並且將大部分的冬天時間都待在舒適的巢屋裡。"
+    }
+  },
   {
     "id": "threads-18166988656505192",
     "category": "Threads 河狸短篇",
