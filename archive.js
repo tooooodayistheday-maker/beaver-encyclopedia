@@ -248,6 +248,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "美國國家公園管理局・冰河國家公園",
     "url": "https://www.nps.gov/glac/learn/education/beaver-natural-history-narrative.htm"
   },
+  "threads-18297001159290315-source-1": {
+    "name": "密西根大學動物多樣性資料庫・歐亞河狸",
+    "url": "https://animaldiversity.org/accounts/Castor_fiber/"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -306,6 +310,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18297001159290315",
+    "category": "Threads 河狸短篇",
+    "title": "歐亞河狸在十六世紀曾被教宗視為魚類",
+    "summary": "十六世紀時，教宗曾宣稱歐亞河狸可以被視為一種魚類，讓人們在天主教的齋戒日食用。",
+    "body": "十六世紀時，教宗曾宣稱歐亞河狸可以被視為一種魚類，讓人們在天主教的齋戒日食用。\n\n歐亞河狸是半水棲動物，尾巴裸露且覆蓋著鱗片，牠們的肉過去也曾是備受珍視的食物。教宗便是依據牠們帶鱗的尾巴與半水棲生活方式，做出這項分類認定。",
+    "paragraphs": [
+      "十六世紀時，教宗曾宣稱歐亞河狸可以被視為一種魚類，讓人們在天主教的齋戒日食用。",
+      "歐亞河狸是半水棲動物，尾巴裸露且覆蓋著鱗片，牠們的肉過去也曾是備受珍視的食物。教宗便是依據牠們帶鱗的尾巴與半水棲生活方式，做出這項分類認定。"
+    ],
+    "species": "歐亞河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18297001159290315-source-1",
+    "sourceIds": [
+      "threads-18297001159290315-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-24",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhUuc2gkc06",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "十六世紀時，教宗曾依據什麼特徵將歐亞河狸視為魚類？",
+      "options": [
+        "牠們帶鱗的尾巴與半水棲生活方式",
+        "牠們在水底挖掘洞穴的築巢習慣",
+        "牠們冬季不冬眠的活動模式",
+        "牠們用前腳捧著食物進食的動作"
+      ],
+      "answer": 0,
+      "explanation": "教宗便是依據牠們帶鱗的尾巴與半水棲生活方式，做出這項分類認定。"
+    }
+  },
   {
     "id": "threads-18037961090912019",
     "category": "Threads 河狸短篇",
