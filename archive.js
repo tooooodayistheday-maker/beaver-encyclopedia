@@ -252,6 +252,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "密西根大學動物多樣性資料庫・歐亞河狸",
     "url": "https://animaldiversity.org/accounts/Castor_fiber/"
   },
+  "threads-17918943894288006-source-1": {
+    "name": "史密森尼國家動物園",
+    "url": "https://nationalzoo.si.edu/animals/beaver"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -310,6 +314,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-17918943894288006",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸的原始發聲構造與嘶嘶聲",
+    "summary": "北美河狸的發聲構造雖然相當原始，但在巢屋內仍會利用各種叫聲與姿勢，和家族成員進行溝通。",
+    "body": "北美河狸的發聲構造雖然相當原始，但在巢屋內仍會利用各種叫聲與姿勢，和家族成員進行溝通。\n\n在史密森尼國家動物園，人們偶爾會聽見北美河狸在不開心的時候發出嘶嘶聲。",
+    "paragraphs": [
+      "北美河狸的發聲構造雖然相當原始，但在巢屋內仍會利用各種叫聲與姿勢，和家族成員進行溝通。",
+      "在史密森尼國家動物園，人們偶爾會聽見北美河狸在不開心的時候發出嘶嘶聲。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-17918943894288006-source-1",
+    "sourceIds": [
+      "threads-17918943894288006-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-25",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhXTRA6kruE",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "根據這則冷知識，北美河狸在不開心的時候，偶爾會發出什麼聲音？",
+      "options": [
+        "嘶嘶聲",
+        "拍水聲",
+        "咕嚕聲",
+        "口哨聲"
+      ],
+      "answer": 0,
+      "explanation": "在史密森尼國家動物園，人們偶爾會聽見北美河狸在不開心的時候發出嘶嘶聲。"
+    }
+  },
   {
     "id": "threads-18297001159290315",
     "category": "Threads 河狸短篇",
