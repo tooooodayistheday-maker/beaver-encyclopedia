@@ -256,6 +256,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "史密森尼國家動物園",
     "url": "https://nationalzoo.si.edu/animals/beaver"
   },
+  "threads-18005655447023048-source-1": {
+    "name": "美國國家公園管理局・阿卡迪亞",
+    "url": "https://www.nps.gov/articles/north-american-beaver-acadia.htm"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -314,6 +318,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18005655447023048",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸幾乎總是在夜晚工作的夜行性習性",
+    "summary": "英文裡常用「像河狸一樣忙碌」（busy as a beaver）來形容勤奮工作的態度，而北美河狸在阿卡迪亞國家公園確實也…",
+    "body": "英文裡常用「像河狸一樣忙碌」（busy as a beaver）來形容勤奮工作的態度，而北美河狸在阿卡迪亞國家公園確實也是最忙碌的居民之一。\n\n不過，牠們其實是夜行性動物，幾乎總是在夜晚工作。",
+    "paragraphs": [
+      "英文裡常用「像河狸一樣忙碌」（busy as a beaver）來形容勤奮工作的態度，而北美河狸在阿卡迪亞國家公園確實也是最忙碌的居民之一。",
+      "不過，牠們其實是夜行性動物，幾乎總是在夜晚工作。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18005655447023048-source-1",
+    "sourceIds": [
+      "threads-18005655447023048-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-26",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhZ4ECWEWlg",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "阿卡迪亞國家公園的北美河狸幾乎總是在什麼時候工作？",
+      "options": [
+        "幾乎總是在夜晚工作",
+        "幾乎總是在清晨工作",
+        "幾乎總是在正午工作",
+        "幾乎總是在黃昏工作"
+      ],
+      "answer": 0,
+      "explanation": "不過，牠們其實是夜行性動物，幾乎總是在夜晚工作。"
+    }
+  },
   {
     "id": "threads-17918943894288006",
     "category": "Threads 河狸短篇",
