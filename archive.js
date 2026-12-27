@@ -260,6 +260,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "美國國家公園管理局・阿卡迪亞",
     "url": "https://www.nps.gov/articles/north-american-beaver-acadia.htm"
   },
+  "threads-18137244769787339-source-1": {
+    "name": "俄勒岡動物園",
+    "url": "https://www.oregonzoo.org/animals/american-beaver"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -318,6 +322,40 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18137244769787339",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸常被誤認為海狸鼠",
+    "summary": "北美河狸有時會被誤認為另一種外型相似的齧齒類動物——海狸鼠。",
+    "body": "北美河狸有時會被誤認為另一種外型相似的齧齒類動物——海狸鼠。\n\n海狸鼠原產於南美洲，和北美河狸一樣棲息在沼澤與湖泊中，但牠們的外型其實更像體型龐大、圓胖的老鼠，並且長著又長又圓的尾巴。\n\n從十九世紀開始，由於市場對海狸鼠毛皮的需求大增，這種動物幾乎被引進到世界各地，包括美國奧勒岡州在內。",
+    "paragraphs": [
+      "北美河狸有時會被誤認為另一種外型相似的齧齒類動物——海狸鼠。",
+      "海狸鼠原產於南美洲，和北美河狸一樣棲息在沼澤與湖泊中，但牠們的外型其實更像體型龐大、圓胖的老鼠，並且長著又長又圓的尾巴。",
+      "從十九世紀開始，由於市場對海狸鼠毛皮的需求大增，這種動物幾乎被引進到世界各地，包括美國奧勒岡州在內。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18137244769787339-source-1",
+    "sourceIds": [
+      "threads-18137244769787339-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-27",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/Dhcc2F8I5yO",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "根據本文，海狸鼠從十九世紀開始因為什麼原因幾乎被引進到世界各地？",
+      "options": [
+        "市場對海狸鼠毛皮的需求大增",
+        "為了取代沼澤與湖泊中的北美河狸",
+        "南美洲的湖泊與沼澤棲地大幅減少",
+        "各地動物園大量引進作為展示動物"
+      ],
+      "answer": 0,
+      "explanation": "從十九世紀開始，由於市場對海狸鼠毛皮的需求大增，這種動物幾乎被引進到世界各地，包括美國奧勒岡州在內。"
+    }
+  },
   {
     "id": "threads-18005655447023048",
     "category": "Threads 河狸短篇",

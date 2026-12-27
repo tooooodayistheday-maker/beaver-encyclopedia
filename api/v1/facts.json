@@ -1,6 +1,22 @@
 {
   "data": [
     {
+      "id": "threads-18137244769787339",
+      "title": "北美河狸常被誤認為海狸鼠",
+      "fact": "北美河狸有時會被誤認為另一種外型相似的齧齒類動物——海狸鼠。",
+      "story": "北美河狸有時會被誤認為另一種外型相似的齧齒類動物——海狸鼠。\n\n海狸鼠原產於南美洲，和北美河狸一樣棲息在沼澤與湖泊中，但牠們的外型其實更像體型龐大、圓胖的老鼠，並且長著又長又圓的尾巴。\n\n從十九世紀開始，由於市場對海狸鼠毛皮的需求大增，這種動物幾乎被引進到世界各地，包括美國奧勒岡州在內。",
+      "category": "Threads 河狸短篇",
+      "source_name": "俄勒岡動物園",
+      "source_url": "https://www.oregonzoo.org/animals/american-beaver",
+      "threads_url": "https://www.threads.com/@tooooodayistheday/post/Dhcc2F8I5yO",
+      "url": "https://tooooodayistheday-maker.github.io/beaver-encyclopedia/#fact=threads-18137244769787339",
+      "published_date": "2026-12-27",
+      "primary_source_url": "https://www.oregonzoo.org/animals/american-beaver",
+      "source_count": 1,
+      "is_test": false,
+      "updated_at": "2026-12-27T16:01:51+08:00"
+    },
+    {
       "id": "threads-18005655447023048",
       "title": "北美河狸幾乎總是在夜晚工作的夜行性習性",
       "fact": "英文裡常用「像河狸一樣忙碌」（busy as a beaver）來形容勤奮工作的態度，而北美河狸在阿卡迪亞國家公園確實也…",
@@ -1490,5 +1506,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 93
+  "total": 94
 }
