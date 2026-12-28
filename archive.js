@@ -264,6 +264,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "俄勒岡動物園",
     "url": "https://www.oregonzoo.org/animals/american-beaver"
   },
+  "threads-17919875250573417-source-1": {
+    "name": "密西根大學動物多樣性資料庫・北美河狸",
+    "url": "https://animaldiversity.org/accounts/Castor_canadensis/"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -322,6 +326,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-17919875250573417",
+    "category": "Threads 河狸短篇",
+    "title": "年長北美河狸會無視年幼成員的拍尾警告",
+    "summary": "北美河狸遇見危險時，會用尾巴拍擊水面發出巨大聲響，藉此警告同伴。",
+    "body": "北美河狸遇見危險時，會用尾巴拍擊水面發出巨大聲響，藉此警告同伴。\n\n不過這種警告方式並不總是有效。在北美河狸的群體中，年長的河狸往往會直接無視年幼成員拍擊水面發出的警告聲。",
+    "paragraphs": [
+      "北美河狸遇見危險時，會用尾巴拍擊水面發出巨大聲響，藉此警告同伴。",
+      "不過這種警告方式並不總是有效。在北美河狸的群體中，年長的河狸往往會直接無視年幼成員拍擊水面發出的警告聲。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-17919875250573417-source-1",
+    "sourceIds": [
+      "threads-17919875250573417-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-28",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhfBowvk_Ru",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "關於北美河狸拍擊水面警告同伴的行為，下列敘述何者正確？",
+      "options": [
+        "這種拍擊水面的警告方式在群體中總是有效",
+        "年長的河狸往往會直接無視年幼成員拍擊水面發出的警告聲",
+        "年長的河狸每次聽到警告都會立刻下潛",
+        "只有年幼成員會用尾巴拍擊水面發出聲響"
+      ],
+      "answer": 1,
+      "explanation": "在北美河狸的群體中，年長的河狸往往會直接無視年幼成員拍擊水面發出的警告聲。"
+    }
+  },
   {
     "id": "threads-18137244769787339",
     "category": "Threads 河狸短篇",
