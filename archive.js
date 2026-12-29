@@ -268,6 +268,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "密西根大學動物多樣性資料庫・北美河狸",
     "url": "https://animaldiversity.org/accounts/Castor_canadensis/"
   },
+  "threads-17952561957385285-source-1": {
+    "name": "阿拉斯加魚類與野生動物部門",
+    "url": "https://www.adfg.alaska.gov/index.cfm?adfg=beaver.main"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -326,6 +330,40 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-17952561957385285",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸因食物耗盡而舉家遷徙",
+    "summary": "北美河狸群落的生活很大程度取決於食物供應，當一個區域的食物被吃光時，整個家族就會遷徙到新的家園。",
+    "body": "北美河狸群落的生活很大程度取決於食物供應，當一個區域的食物被吃光時，整個家族就會遷徙到新的家園。\n\n北美河狸不只吃樹皮，也吃各種水生植物、根部與草類。當周邊的食物逐漸耗盡時，牠們就必須到離家更遠的地方覓食，而這會增加遭遇掠食者的危險。\n\n在阿拉斯加，狼、猞猁、熊與人類都是北美河狸重要的掠食者。",
+    "paragraphs": [
+      "北美河狸群落的生活很大程度取決於食物供應，當一個區域的食物被吃光時，整個家族就會遷徙到新的家園。",
+      "北美河狸不只吃樹皮，也吃各種水生植物、根部與草類。當周邊的食物逐漸耗盡時，牠們就必須到離家更遠的地方覓食，而這會增加遭遇掠食者的危險。",
+      "在阿拉斯加，狼、猞猁、熊與人類都是北美河狸重要的掠食者。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-17952561957385285-source-1",
+    "sourceIds": [
+      "threads-17952561957385285-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-29",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhhmcYYEkZG",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "當周邊的食物逐漸耗盡時，北美河狸必須到離家更遠的地方覓食，這會帶來什麼影響？",
+      "options": [
+        "增加遭遇掠食者的危險",
+        "讓樹皮變得更容易消化",
+        "使巢屋的水位大幅上升",
+        "讓牠們立刻進入冬眠狀態"
+      ],
+      "answer": 0,
+      "explanation": "當周邊的食物逐漸耗盡時，牠們就必須到離家更遠的地方覓食，而這會增加遭遇掠食者的危險。"
+    }
+  },
   {
     "id": "threads-17919875250573417",
     "category": "Threads 河狸短篇",
