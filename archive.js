@@ -272,6 +272,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "阿拉斯加魚類與野生動物部門",
     "url": "https://www.adfg.alaska.gov/index.cfm?adfg=beaver.main"
   },
+  "threads-18107181650430246-source-1": {
+    "name": "美國國家公園管理局・落磯山",
+    "url": "https://www.nps.gov/romo/learn/nature/beavers.htm"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -330,6 +334,40 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18107181650430246",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸多個家庭共居的大型群落",
+    "summary": "北美河狸會由一對終身伴侶的成年個體、一歲幼獸與幼崽組成核心家庭。",
+    "body": "北美河狸會由一對終身伴侶的成年個體、一歲幼獸與幼崽組成核心家庭。\n\n不過，牠們未必只以單一家庭生活。數個北美河狸家庭也可能共同生活在一個大型群落中，並建造圓頂狀的巢屋。\n\n這類巢屋由樹枝、木棍與泥巴築成，位置可能位在池塘中央，也可能建在岸邊。",
+    "paragraphs": [
+      "北美河狸會由一對終身伴侶的成年個體、一歲幼獸與幼崽組成核心家庭。",
+      "不過，牠們未必只以單一家庭生活。數個北美河狸家庭也可能共同生活在一個大型群落中，並建造圓頂狀的巢屋。",
+      "這類巢屋由樹枝、木棍與泥巴築成，位置可能位在池塘中央，也可能建在岸邊。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18107181650430246-source-1",
+    "sourceIds": [
+      "threads-18107181650430246-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-30",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhkLN8woC2k",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "關於北美河狸的群居與築巢方式，下列哪一項敘述符合文中描述？",
+      "options": [
+        "數個北美河狸家庭也可能共同生活在一個大型群落中",
+        "北美河狸終其一生只能以單一核心家庭獨自生活",
+        "北美河狸的圓頂狀巢屋只會用石塊與沙土堆疊而成",
+        "北美河狸的巢屋只會建在乾燥的樹梢，不會出現在池塘中央"
+      ],
+      "answer": 0,
+      "explanation": "數個北美河狸家庭也可能共同生活在一個大型群落中，並建造圓頂狀的巢屋。"
+    }
+  },
   {
     "id": "threads-17952561957385285",
     "category": "Threads 河狸短篇",
