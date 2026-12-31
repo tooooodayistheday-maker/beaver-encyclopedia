@@ -276,6 +276,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "美國國家公園管理局・落磯山",
     "url": "https://www.nps.gov/romo/learn/nature/beavers.htm"
   },
+  "threads-18138410341831575-source-1": {
+    "name": "美國國家公園管理局・冰河國家公園",
+    "url": "https://www.nps.gov/glac/learn/education/beaver-natural-history-narrative.htm"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -334,6 +338,39 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18138410341831575",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸在水中能避開陸地掠食者",
+    "summary": "北美河狸是出色的游泳健將，但在陸地上的行動卻相當緩慢。",
+    "body": "北美河狸是出色的游泳健將，但在陸地上的行動卻相當緩慢。\n\n在陸地上時，北美河狸會成為郊狼與美洲獅的獵物。不過一旦回到水中，牠們就能憑藉優異的游泳能力，在水中安全避開掠食者。",
+    "paragraphs": [
+      "北美河狸是出色的游泳健將，但在陸地上的行動卻相當緩慢。",
+      "在陸地上時，北美河狸會成為郊狼與美洲獅的獵物。不過一旦回到水中，牠們就能憑藉優異的游泳能力，在水中安全避開掠食者。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18138410341831575-source-1",
+    "sourceIds": [
+      "threads-18138410341831575-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2026-12-31",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhmwCepGdAe",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "根據內容，北美河狸在陸地上行動緩慢時，會成為哪兩種動物的獵物？",
+      "options": [
+        "灰狼與赤狐",
+        "郊狼與美洲獅",
+        "黑熊與棕熊",
+        "水獺與麝鼠"
+      ],
+      "answer": 1,
+      "explanation": "在陸地上時，北美河狸會成為郊狼與美洲獅的獵物。"
+    }
+  },
   {
     "id": "threads-18107181650430246",
     "category": "Threads 河狸短篇",
