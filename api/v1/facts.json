@@ -1,6 +1,22 @@
 {
   "data": [
     {
+      "id": "threads-17987479404149933",
+      "title": "歐亞河狸的毛皮曾被當作貨幣使用",
+      "fact": "歐亞河狸過去曾因毛皮、海狸香與肉類而遭到大量捕獵，直到瀕臨滅絕為止。",
+      "story": "歐亞河狸過去曾因毛皮、海狸香與肉類而遭到大量捕獵，直到瀕臨滅絕為止。\n\n在當時，歐亞河狸的毛皮除了被拿來販售之外，甚至曾直接被當作貨幣使用。\n\n這些毛皮主要用於製作衣物與毛氈，其中又以毛氈帽最為著名。",
+      "category": "Threads 河狸短篇",
+      "source_name": "密西根大學動物多樣性資料庫・歐亞河狸",
+      "source_url": "https://animaldiversity.org/accounts/Castor_fiber/",
+      "threads_url": "https://www.threads.com/@tooooodayistheday/post/DhpUzowkjBz",
+      "url": "https://tooooodayistheday-maker.github.io/beaver-encyclopedia/#fact=threads-17987479404149933",
+      "published_date": "2027-01-01",
+      "primary_source_url": "https://animaldiversity.org/accounts/Castor_fiber/",
+      "source_count": 1,
+      "is_test": false,
+      "updated_at": "2027-01-01T16:01:57+08:00"
+    },
+    {
       "id": "threads-18138410341831575",
       "title": "北美河狸在水中能避開陸地掠食者",
       "fact": "北美河狸是出色的游泳健將，但在陸地上的行動卻相當緩慢。",
@@ -1570,5 +1586,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 98
+  "total": 99
 }

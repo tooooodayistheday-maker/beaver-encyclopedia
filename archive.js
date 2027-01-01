@@ -280,6 +280,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "美國國家公園管理局・冰河國家公園",
     "url": "https://www.nps.gov/glac/learn/education/beaver-natural-history-narrative.htm"
   },
+  "threads-17987479404149933-source-1": {
+    "name": "密西根大學動物多樣性資料庫・歐亞河狸",
+    "url": "https://animaldiversity.org/accounts/Castor_fiber/"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -338,6 +342,40 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-17987479404149933",
+    "category": "Threads 河狸短篇",
+    "title": "歐亞河狸的毛皮曾被當作貨幣使用",
+    "summary": "歐亞河狸過去曾因毛皮、海狸香與肉類而遭到大量捕獵，直到瀕臨滅絕為止。",
+    "body": "歐亞河狸過去曾因毛皮、海狸香與肉類而遭到大量捕獵，直到瀕臨滅絕為止。\n\n在當時，歐亞河狸的毛皮除了被拿來販售之外，甚至曾直接被當作貨幣使用。\n\n這些毛皮主要用於製作衣物與毛氈，其中又以毛氈帽最為著名。",
+    "paragraphs": [
+      "歐亞河狸過去曾因毛皮、海狸香與肉類而遭到大量捕獵，直到瀕臨滅絕為止。",
+      "在當時，歐亞河狸的毛皮除了被拿來販售之外，甚至曾直接被當作貨幣使用。",
+      "這些毛皮主要用於製作衣物與毛氈，其中又以毛氈帽最為著名。"
+    ],
+    "species": "歐亞河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-17987479404149933-source-1",
+    "sourceIds": [
+      "threads-17987479404149933-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2027-01-01",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/DhpUzowkjBz",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "過去人們曾將歐亞河狸的哪個部位當作貨幣使用？",
+      "options": [
+        "牙齒",
+        "毛皮",
+        "尾巴",
+        "海狸香"
+      ],
+      "answer": 1,
+      "explanation": "在當時，歐亞河狸的毛皮除了被拿來販售之外，甚至曾直接被當作貨幣使用。"
+    }
+  },
   {
     "id": "threads-18138410341831575",
     "category": "Threads 河狸短篇",
