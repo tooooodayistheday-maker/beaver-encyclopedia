@@ -284,6 +284,10 @@ Object.assign(window.BEAVER_SOURCES, {
     "name": "密西根大學動物多樣性資料庫・歐亞河狸",
     "url": "https://animaldiversity.org/accounts/Castor_fiber/"
   },
+  "threads-18142639408634377-source-1": {
+    "name": "史密森尼國家動物園",
+    "url": "https://nationalzoo.si.edu/animals/beaver"
+  },
   "threads-18104114801347083-source-1": {
     "name": "How can beavers save government‘s money - Nature Conservation Agency of the Czech Republic - AOPK ČR",
     "url": "https://brdy.aopk.gov.cz/web/en/-/beavers-save-governments-money"
@@ -342,6 +346,40 @@ Object.assign(window.BEAVER_SOURCES, {
   }
 });
 window.BEAVER_ARCHIVE = [
+  {
+    "id": "threads-18142639408634377",
+    "category": "Threads 河狸短篇",
+    "title": "北美河狸媽媽搬運幼崽的方式",
+    "summary": "北美河狸媽媽在陸地上時，常會用寬闊的尾巴載著幼崽移動。",
+    "body": "北美河狸媽媽在陸地上時，常會用寬闊的尾巴載著幼崽移動。\n\n有時雌性北美河狸甚至會直立行走，用前腳掌抱著幼崽。\n\n到了水中，北美河狸幼崽則可能會趴在媽媽的背上休息。",
+    "paragraphs": [
+      "北美河狸媽媽在陸地上時，常會用寬闊的尾巴載著幼崽移動。",
+      "有時雌性北美河狸甚至會直立行走，用前腳掌抱著幼崽。",
+      "到了水中，北美河狸幼崽則可能會趴在媽媽的背上休息。"
+    ],
+    "species": "北美河狸",
+    "scopeLabel": "原文範圍",
+    "source": "threads-18142639408634377-source-1",
+    "sourceIds": [
+      "threads-18142639408634377-source-1"
+    ],
+    "icon": "leaf",
+    "publishedDate": "2027-01-02",
+    "threadsUrl": "https://www.threads.com/@tooooodayistheday/post/Dhr5mkSHTFd",
+    "archive": true,
+    "eventDate": "",
+    "quiz": {
+      "question": "在水中時，北美河狸幼崽可能會趴在哪裡休息？",
+      "options": [
+        "媽媽的背上",
+        "媽媽的尾巴上",
+        "池塘的岸邊",
+        "巢屋的屋頂"
+      ],
+      "answer": 0,
+      "explanation": "到了水中，北美河狸幼崽則可能會趴在媽媽的背上休息。"
+    }
+  },
   {
     "id": "threads-17987479404149933",
     "category": "Threads 河狸短篇",

@@ -1,6 +1,22 @@
 {
   "data": [
     {
+      "id": "threads-18142639408634377",
+      "title": "北美河狸媽媽搬運幼崽的方式",
+      "fact": "北美河狸媽媽在陸地上時，常會用寬闊的尾巴載著幼崽移動。",
+      "story": "北美河狸媽媽在陸地上時，常會用寬闊的尾巴載著幼崽移動。\n\n有時雌性北美河狸甚至會直立行走，用前腳掌抱著幼崽。\n\n到了水中，北美河狸幼崽則可能會趴在媽媽的背上休息。",
+      "category": "Threads 河狸短篇",
+      "source_name": "史密森尼國家動物園",
+      "source_url": "https://nationalzoo.si.edu/animals/beaver",
+      "threads_url": "https://www.threads.com/@tooooodayistheday/post/Dhr5mkSHTFd",
+      "url": "https://tooooodayistheday-maker.github.io/beaver-encyclopedia/#fact=threads-18142639408634377",
+      "published_date": "2027-01-02",
+      "primary_source_url": "https://nationalzoo.si.edu/animals/beaver",
+      "source_count": 1,
+      "is_test": false,
+      "updated_at": "2027-01-02T16:01:50+08:00"
+    },
+    {
       "id": "threads-17987479404149933",
       "title": "歐亞河狸的毛皮曾被當作貨幣使用",
       "fact": "歐亞河狸過去曾因毛皮、海狸香與肉類而遭到大量捕獵，直到瀕臨滅絕為止。",
@@ -1586,5 +1602,5 @@
     }
   ],
   "next_cursor": null,
-  "total": 99
+  "total": 100
 }
